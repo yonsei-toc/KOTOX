@@ -1,4 +1,4 @@
-# Obfuscation Rules for Detecting and Detoxifying Korean Toxicity
+# A Unified Benchmark for Detecting, Recovering and Detoxifying Obfuscated Korean Toxicity
 
 <p align="center">
   <a href="https://github.com/leeyejin1231/KOTOX/stargazers">
